@@ -1,14 +1,14 @@
 # Файлы Midgard
 
-Версия: **2026.11.24.2**. Всего файлов: **233**.
+Версия: **2026.11.29.1**. Всего файлов: **234**.
 
 Полный состав ZIP: пути относительно папки игры, размеры и SHA-256 каждого файла.
 
 [Установка и описание сборки](README.md) · [Машиночитаемый список](latest.json)
 
-Архив: [Midgard-Modpack-2026.11.24.2.zip](https://github.com/Ammatias/Valheim-Mod-Pack/releases/download/midgard-2026.11.24.2/Midgard-Modpack-2026.11.24.2.zip) — 784 554 285 байт.
+Архив: [Midgard-Modpack-2026.11.29.1.zip](https://github.com/Ammatias/Valheim-Mod-Pack/releases/download/midgard-2026.11.29.1/Midgard-Modpack-2026.11.29.1.zip) — 784 557 980 байт.
 
-SHA-256 архива: `45d18eb8bcfd3592496ba195c8471129280beb7b0996aadc97c4e3c33f6c2e63`.
+SHA-256 архива: `1d73ed2778e035ee671166a29f99183dd6f5ca6f122b6ec239965566142394cf`.
 
 ## Загрузчик BepInEx (21)
 
@@ -36,7 +36,7 @@ SHA-256 архива: `45d18eb8bcfd3592496ba195c8471129280beb7b0996aadc97c4e3c33
 | [doorstop_config.ini](doorstop_config.ini) | 1 460 | `4d5c6dfa0f771c6a5b1b0c559aca0bd0ece7d08b08fff894708dc3b73ce73cfc` |
 | [winhttp.dll](winhttp.dll) | 26 112 | `93406d0a02e7c164b89828cbfe3b289930a112d2eca50bd4a52e72ece169e6a8` |
 
-## Моды и их ресурсы (184)
+## Моды и их ресурсы (185)
 
 | Файл | Размер, байт | SHA-256 |
 |---|---:|---|
@@ -201,6 +201,7 @@ SHA-256 архива: `45d18eb8bcfd3592496ba195c8471129280beb7b0996aadc97c4e3c33
 | [BepInEx/plugins/Jotunn/Jotunn.dll.mdb](BepInEx/plugins/Jotunn/Jotunn.dll.mdb) | 152 306 | `0e4caf66e7b3ae3344779f4d3f2c85a1a4204e734a94a0cd47888bf76a732e5d` |
 | [BepInEx/plugins/Jotunn/Jotunn.pdb](BepInEx/plugins/Jotunn/Jotunn.pdb) | 1 345 024 | `1f3e60d5b60ad2b187233d50d2aaaaace5af3a8a14da6ee8ed7c4e41a3027d82` |
 | [BepInEx/plugins/Jotunn/Jotunn.xml](BepInEx/plugins/Jotunn/Jotunn.xml) | 519 875 | `f1514f61744160645cf503b7286ca1f9198fbbeb4caa38dfeb8f4adab39021dc` |
+| [BepInEx/plugins/MidgardInventorySlotRestore.dll](BepInEx/plugins/MidgardInventorySlotRestore.dll) | 8 192 | `1345813c53d07f9cd68b6574f59ba6cb99e4902c0179cd679a3401e05e1a70bb` |
 | [BepInEx/plugins/ModSettings.dll](BepInEx/plugins/ModSettings.dll) | 62 976 | `c2263139a38625f0a89f08321a5fae94724861528c59ba0b1d0c959522ced5f3` |
 | [BepInEx/plugins/Monstrum/Monstrum.dll](BepInEx/plugins/Monstrum/Monstrum.dll) | 122 234 880 | `d3ae4a24cb6f89966cd6dcecc7fbafa7a7856e9d932ee25d92a137fdc2332f3c` |
 | [BepInEx/plugins/PlanBuild/CHANGELOG.md](BepInEx/plugins/PlanBuild/CHANGELOG.md) | 23 732 | `43ae43600b73de602275b6b0a34ad43f193fd8c0de99d84ead05fc40bae84b35` |

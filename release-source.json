@@ -1,15 +1,15 @@
 {
   "mode": "update",
-  "pack": "Helheim",
+  "pack": "Midgard",
   "base_version": "2026.11.24.2",
-  "version": "2026.11.25.1",
-  "notes": "Helheim: added AutoServerPassword 1.0.2 for remembering server passwords on the client. Full ZIP with mods and BepInEx, BAT launcher, and SHA256SUMS.txt.",
+  "version": "2026.11.29.1",
+  "notes": "Midgard: added Inventory Slot Restore 1.0.0 to return already-equipped armor to Inventory Plus equipment slots after joining. Includes the complete client ZIP with BepInEx, BAT launcher and SHA256SUMS.txt. Existing launchers update automatically. Original Inventory Plus and all other pack files are unchanged.",
   "additions": [
     {
-      "path": "BepInEx/plugins/AutoServerPassword.dll",
-      "bytes": 47104,
-      "sha256": "5faebea7b8f4d8b2d9a7f87b5d29e52b25b2b54537f3a1d579e04d95891da038",
-      "url": "https://raw.githubusercontent.com/Ammatias/Valheim-Mod-Pack/286dbc61420d10db0d13d94fb4ab3bea6c054e7a/Midgard/BepInEx/plugins/AutoServerPassword.dll"
+      "path": "BepInEx/plugins/MidgardInventorySlotRestore.dll",
+      "bytes": 8192,
+      "sha256": "1345813c53d07f9cd68b6574f59ba6cb99e4902c0179cd679a3401e05e1a70bb",
+      "url": "https://raw.githubusercontent.com/Ammatias/Valheim-Mod-Pack/84b662b707b48c1439f7e6825782688bbf88a1df/addons/InventorySlotRestore/MidgardInventorySlotRestore.dll"
     }
   ]
 }

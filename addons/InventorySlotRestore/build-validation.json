@@ -1,0 +1,23 @@
+{
+  "version": "1.1.0",
+  "compiler": "Mono C# 6.8.0.105",
+  "warnings_as_errors": true,
+  "compiled_against_game": "1.0.32",
+  "transfer_invariant_scenarios_passed": 7,
+  "production_hook_adapter_scenarios_passed": 7,
+  "reflection_api_probe_passed": true,
+  "outputs": {
+    "TransferCore.Tests": "PASS: 7 equipment-transfer invariant scenarios.\n",
+    "Scope.Tests": "PASS: 7 production-hook scenarios with test-only game adapters.\n",
+    "ApiProbe": "API InventoryPlus.Boolean InSlot(ItemData)\nAPI InventoryPlus.Int32 Slot(ItemData)\nAPI InventoryPlus.Void Notify(Inventory)\nAPI InventoryPlus+Equip.Void Postfix(Humanoid, ItemData, Boolean)\nAPI InventoryPlus.Void ClickEquipmentSlot(Int32, InputButton)\nAPI Player.Void OnSpawned(Boolean)\nAPI Humanoid.Boolean IsItemEquiped(ItemData)\nAPI InventoryGui.Void Show(Container, Int32)\nAPI Inventory.Void Changed(Boolean, Boolean)\nAPI Inventory.Void MoveAll(Inventory)\nAPI Container.Void RPC_TakeAllResponse(Int64, Boolean)\nAPI TombStone.Boolean IsOwner()\nPASS: real Inventory Plus/game APIs and RPC argument/state bindings.\n"
+  },
+  "runtime_game_test": false,
+  "original_inventoryplus_modified": false,
+  "server_restarted": false,
+  "dll_bytes": 14336,
+  "dll_sha256": "b76aff9307d0c381c6b4837af807bf98d2e91eaf76bc79022a76b4299be14e64",
+  "source_sha256": {
+    "SlotRestorePlugin.cs": "9b037768c33af4e36c4ed92908fa94651e6223e32f44bcd23f22325480420409",
+    "SlotTransferCore.cs": "e5e119ea3f44ba9f15f86e8fa0cbf993600eebef30276bb33ddf5e3de6a1769e"
+  }
+}

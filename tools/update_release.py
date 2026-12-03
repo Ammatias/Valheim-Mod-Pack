@@ -40,6 +40,19 @@ def add_record(items, name, data, expected_sha):
     items[name] = (record, data)
 
 
+def replace_record(items, name, data, expected_sha, before_sha):
+    name = safe_path(name).as_posix()
+    if not managed(name) or Path(name).name.casefold() == 'passwords.json' or name not in items:
+        raise ValueError('Replacement must name an existing runtime file exactly')
+    record, original = items[name]
+    if record['sha256'] != before_sha or hashlib.sha256(original).hexdigest() != before_sha:
+        raise ValueError('Replacement base checksum mismatch')
+    if hashlib.sha256(data).hexdigest() != expected_sha:
+        raise ValueError('Replacement checksum mismatch')
+    updated = dict(record, bytes=len(data), sha256=expected_sha)
+    items[name] = (updated, data)
+
+
 def update(config, repo):
     pack, version = config['pack'], config['version']
     if pack not in ['Midgard', 'Helheim'] or not re.fullmatch(r'\d{4}\.\d{2}\.\d{2}\.\d+', version):
@@ -56,13 +69,21 @@ def update(config, repo):
     items = collect_existing(folder, manifest)
     with tempfile.TemporaryDirectory(prefix='valheim-pack-update-') as temp:
         work = Path(temp)
-        for index, addition in enumerate(config['additions']):
+        for index, addition in enumerate(config.get('additions', [])):
             prefix = f'https://raw.githubusercontent.com/{repo}/'
             if not addition['url'].startswith(prefix):
                 raise ValueError('Unexpected addition source')
             target = work / f'addition-{index}'
             download(addition['url'], target, addition['bytes'], addition['sha256'])
             add_record(items, addition['path'], target.read_bytes(), addition['sha256'])
+        for index, replacement in enumerate(config.get('replacements', [])):
+            prefix = f'https://raw.githubusercontent.com/{repo}/'
+            if not replacement['url'].startswith(prefix):
+                raise ValueError('Unexpected replacement source')
+            target = work / f'replacement-{index}'
+            download(replacement['url'], target, replacement['bytes'], replacement['sha256'])
+            replace_record(items, replacement['path'], target.read_bytes(),
+                           replacement['sha256'], replacement['before_sha256'])
         output = work / 'release'
         new = assemble(pack, version, repo, list(items.values()), output, folder / (pack + '-Modpack.bat'))
         if existing_release is None:

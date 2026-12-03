@@ -1,6 +1,6 @@
 # Midgard
 
-[Скачать Midgard-Modpack.bat](https://github.com/Ammatias/Valheim-Mod-Pack/releases/download/midgard-2026.11.29.1/Midgard-Modpack.bat) · [Полный комплект и контрольные суммы](https://github.com/Ammatias/Valheim-Mod-Pack/releases/tag/midgard-2026.11.29.1)
+[Скачать Midgard-Modpack.bat](https://github.com/Ammatias/Valheim-Mod-Pack/releases/download/midgard-2026.12.03.1/Midgard-Modpack.bat) · [Полный комплект и контрольные суммы](https://github.com/Ammatias/Valheim-Mod-Pack/releases/tag/midgard-2026.12.03.1)
 
 Положите батник рядом с `valheim.exe` в отдельной чистой папке игры, откройте Steam и запустите батник. Он установит сборку и запустит Valheim. При следующих запусках он проверит обновления.
 
@@ -14,7 +14,7 @@
 
 ValheimPlus, Jotunn, Warfare, Monstrum, PlanBuild, PlantEverything, PlantEasily, InventoryPlus, BetterArchery, ComboSpear, TrashItems, AutoServerPassword, ModSettings, Badgers Shading Overhaul и Skies.
 
-С версии `2026.11.29.1` включено [Midgard Inventory Slot Restore 1.0.0](../addons/InventorySlotRestore/): после входа уже надетая экипировка возвращается в отдельные слоты Inventory Plus. Дополнение устанавливается через прежний батник и сохраняется при обновлении. Отдельная ручная установка не требуется.
+В версии `2026.12.03.1` включено [Midgard Inventory Slot Restore 1.1.0](../addons/InventorySlotRestore/): возвращает уже надетую броню в отдельные слоты после изменений инвентаря, а при «Забрать всё» из собственной могилы переносит экипировку в свободные отдельные слоты даже при заполненной обычной сетке. Возвращённую снятую броню можно надеть правой кнопкой в слоте. Дополнение устанавливается через прежний батник; после обновления требуется перезапустить только клиент игры.
 
 Настройки в `BepInEx/config` сохраняются. Дополнительные моды из управляемых каталогов удаляются при обновлении. Для Helheim используйте другую папку игры.
 

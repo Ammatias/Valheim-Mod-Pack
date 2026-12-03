@@ -1,15 +1,17 @@
 {
   "mode": "update",
   "pack": "Midgard",
-  "base_version": "2026.11.24.2",
-  "version": "2026.11.29.1",
-  "notes": "Midgard: added Inventory Slot Restore 1.0.0 to return already-equipped armor to Inventory Plus equipment slots after joining. Includes the complete client ZIP with BepInEx, BAT launcher and SHA256SUMS.txt. Existing launchers update automatically. Original Inventory Plus and all other pack files are unchanged.",
-  "additions": [
+  "base_version": "2026.11.29.1",
+  "version": "2026.12.03.1",
+  "notes": "Midgard: Inventory Slot Restore 1.1.0 adds owner-tombstone equipment recovery into free equipment slots, checks equipped armor after inventory changes, and allows explicit right-click equip of recovered gear. Replaces only the previous companion DLL; Inventory Plus and all other runtime files are unchanged. Tested compilation, API bindings, and 14 transfer/hook scenarios; Unity/Windows gameplay validation is still required. Existing BAT launchers update automatically; no dedicated-server restart is needed.",
+  "additions": [],
+  "replacements": [
     {
       "path": "BepInEx/plugins/MidgardInventorySlotRestore.dll",
-      "bytes": 8192,
-      "sha256": "1345813c53d07f9cd68b6574f59ba6cb99e4902c0179cd679a3401e05e1a70bb",
-      "url": "https://raw.githubusercontent.com/Ammatias/Valheim-Mod-Pack/84b662b707b48c1439f7e6825782688bbf88a1df/addons/InventorySlotRestore/MidgardInventorySlotRestore.dll"
+      "before_sha256": "1345813c53d07f9cd68b6574f59ba6cb99e4902c0179cd679a3401e05e1a70bb",
+      "bytes": 14336,
+      "sha256": "b76aff9307d0c381c6b4837af807bf98d2e91eaf76bc79022a76b4299be14e64",
+      "url": "https://raw.githubusercontent.com/Ammatias/Valheim-Mod-Pack/5f9fe4a4c46a2a041de0eb844e1ac494b2065669/addons/InventorySlotRestore/MidgardInventorySlotRestore.dll"
     }
   ]
 }
